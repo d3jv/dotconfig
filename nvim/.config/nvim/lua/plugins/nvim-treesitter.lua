@@ -16,6 +16,9 @@ return {{
             "rust",
             "vim",
             "vimdoc",
+            "html",
+            "make",
+            "cmake",
         })
 
         function _G.TreesitterIndentexpr()
