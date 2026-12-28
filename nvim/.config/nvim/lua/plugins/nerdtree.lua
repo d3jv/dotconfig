@@ -41,7 +41,7 @@ return {
                 local only_tab = vim.fn.tabpagenr("$") == 1
                 if only_tab or tree.isTabTree(tree) then
                     vim.schedule(function()
-                        vim.cmd("quit")
+                        pcall(vim.cmd, "confirm quit")
                     end)
                 end
             end,
