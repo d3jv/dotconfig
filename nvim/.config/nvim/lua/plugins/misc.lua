@@ -13,4 +13,9 @@ return {
     { "Decodetalkers/csharpls-extended-lsp.nvim" },
 
     { "ryanoasis/vim-devicons", lazy = false },
+    {
+        "nvim-treesitter/nvim-treesitter",
+        lazy = false,
+        build = ":TSUpdate",
+    }
 };
