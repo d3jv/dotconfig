@@ -44,40 +44,40 @@ set("n", "<leader>a", "<cmd>lua vim.lsp.buf.code_action()<cr>", opts)
 
 -- format selection
 set({ "n", "v" }, "<leader>f", function()
-    vim.lsp.buf.format({ async = false })
+	vim.lsp.buf.format({ async = false })
 end)
 
 ---------- FILETYPE ----------
 vim.filetype.add({
-    extension = {
-        ad = "asciidoctor",
-        arb = "json",
-        razor = "razor",
-        cshtml = "razor",
-    },
+	extension = {
+		ad = "asciidoctor",
+		arb = "json",
+		razor = "razor",
+		cshtml = "razor",
+	},
 })
 
 ---------- LOOK ----------
 vim.lsp.semantic_tokens.enable(false)
 
 local icons = {
-    [vim.diagnostic.severity.ERROR] = "",
-    [vim.diagnostic.severity.WARN] = "",
-    [vim.diagnostic.severity.INFO] = "",
-    [vim.diagnostic.severity.HINT] = "",
+	[vim.diagnostic.severity.ERROR] = "",
+	[vim.diagnostic.severity.WARN] = "",
+	[vim.diagnostic.severity.INFO] = "",
+	[vim.diagnostic.severity.HINT] = "",
 }
 
 vim.diagnostic.config({
-    signs = {
-        text = icons,
-    },
-    virtual_text = {
-        current_line = true,
-        prefix = function(diagnostic)
-            return icons[diagnostic.severity] or "•"
-        end,
-    },
-    float = { source = true },
+	signs = {
+		text = icons,
+	},
+	virtual_text = {
+		current_line = true,
+		prefix = function(diagnostic)
+			return icons[diagnostic.severity] or "•"
+		end,
+	},
+	float = { source = true },
 })
 
 require("lazy-bootstrap")
