@@ -46,10 +46,14 @@ set({ "n", "v" }, "<leader>f", function()
 end)
 
 ---------- FILETYPE ----------
-vim.filetype.add({ extension = {
-  ad = "asciidoctor",
-  arb = "json",
-} })
+vim.filetype.add({
+    extension = {
+        ad = "asciidoctor",
+        arb = "json",
+        razor = "razor",
+        cshtml = "razor",
+    },
+})
 
 ---------- LOOK ----------
 vim.lsp.semantic_tokens.enable(false)

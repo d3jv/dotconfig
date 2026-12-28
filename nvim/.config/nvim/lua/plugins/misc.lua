@@ -10,6 +10,7 @@ return {
     { "tpope/vim-sleuth" },
     { "tpope/vim-surround" },
     { "junegunn/fzf.vim" },
+    { "Decodetalkers/csharpls-extended-lsp.nvim" },
 
     { "ryanoasis/vim-devicons", lazy = false },
 };
