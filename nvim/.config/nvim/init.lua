@@ -40,6 +40,7 @@ set("n", "gd", "<cmd>lua vim.lsp.buf.definition()<CR>", opts)
 set("n", "gi", "<cmd>lua vim.lsp.buf.implementation()<CR>", opts)
 set("n", "gr", "<cmd>lua vim.lsp.buf.references()<CR>", opts)
 set("n", "gl", "<cmd>lua vim.diagnostic.open_float()<cr>", opts)
+set("n", "<leader>a", "<cmd>lua vim.lsp.buf.code_action()<cr>", opts)
 
 -- format selection
 set({ "n", "v" }, "<leader>f", function()
